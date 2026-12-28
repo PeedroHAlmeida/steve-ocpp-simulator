@@ -1,0 +1,11 @@
+test_automatic_demo (test_integration.IntegrationTests.test_automatic_demo) ... ok
+test_live_report_against_fake_csms (test_integration.IntegrationTests.test_live_report_against_fake_csms) ... ok
+test_parallel_stations_configuration_and_reconnect (test_integration.IntegrationTests.test_parallel_stations_configuration_and_reconnect) ... ok
+test_remote_session_meter_and_stop (test_integration.IntegrationTests.test_remote_session_meter_and_stop) ... ok
+test_rfid_denied (test_integration.IntegrationTests.test_rfid_denied) ... RFID recusado: INVALID
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 5.373s
+
+OK
